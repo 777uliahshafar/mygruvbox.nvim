@@ -1059,9 +1059,9 @@ M.setup = function()
     texOptSep = { link = "GruvboxBlue" },
     texCmdEnv = { fg = colors.violet, bold = config.bold },
     texCmd = { fg = colors.violet, bold = config.bold },
-    texEnvArgName = { link = "GruvboxAqua" },
+    texEnvArgName = { link = "GruvboxRed" },
     texCmdClass = { link = "GruvboxPurple" },
-    texPartArgTitle = { link = "GruvboxYellow" },
+    texPartArgTitle = { link = "GruvboxAqua" },
 
     texCmdTitle = { link = "texCmd" },
     texCmdItem = { link = "texCmd" },
