@@ -102,7 +102,7 @@ M.setup = function()
     MatchParen = { bg = colors.bg3, bold = config.bold },
     ColorColumn = { bg = colors.bg1 },
     Conceal = { fg = colors.yellow },
-    CursorLineNr = { fg = colors.fg5, bg = nil },
+    CursorLineNr = { fg = colors.fg5, bg = colors.bg10 },
     NonText = { link = "GruvboxBg2" },
     SpecialKey = { link = "GruvboxFg4" },
     Visual = { bg = colors.bg3, reverse = config.invert_selection },
