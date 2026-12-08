@@ -2,9 +2,9 @@
 local M = {}
 
 M.colors = {
-  dark0_hard = "#181616",
+  dark0_hard = "#282828",
   dark0 = "#232326",
-  dark0_soft = "#272822",
+  dark0_soft = "#545464",
   dark1 = "#1B1D1E",
   dark2 = "#fe8019",
   dark3 = "#665c54",
@@ -18,7 +18,7 @@ M.colors = {
   dark11 = "#836f4a",
   light0_hard = "#fbf1c7",
   light0 = "#fbf1c7",
-  light0_soft = "#ebdbb2",
+  light0_soft = "#f2ecbc",
   light1 = "#f8f8f2",
   light2 = "#af3a03",
   light3 = "#f9d791",
