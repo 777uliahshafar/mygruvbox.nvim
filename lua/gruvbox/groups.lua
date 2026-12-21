@@ -422,6 +422,7 @@ M.setup = function()
     -- Conceal
     --
     -- @conceal ; for captures that are only used for concealing
+    ["@conceal"] = { link = "Delimiter" },
 
     --
     -- Spell
