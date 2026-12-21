@@ -101,7 +101,7 @@ M.setup = function()
     TabLine = { link = "TabLineFill" },
     MatchParen = { bg = colors.bg3, bold = config.bold },
     ColorColumn = { bg = colors.bg1 },
-    Conceal = { fg = colors.yellow },
+    Conceal = { fg = colors.fg7 },
     CursorLineNr = { fg = colors.fg5, bg = colors.bg10 },
     NonText = { link = "GruvboxBg2" },
     SpecialKey = { link = "GruvboxFg4" },
@@ -133,7 +133,7 @@ M.setup = function()
     vCursor = { link = "Cursor" },
     iCursor = { link = "Cursor" },
     lCursor = { link = "Cursor" },
-    Special = { link = "Delimiter" },
+    Special = { link = "GruvboxOrange" },
     Comment = { fg = colors.fg7, italic = config.italic.comments },
     -- Todo         anything that needs extra attention; mostly the
     --              keywords TODO FIXME and XXX
@@ -422,7 +422,8 @@ M.setup = function()
     -- Conceal
     --
     -- @conceal ; for captures that are only used for concealing
-    ["@conceal"] = { link = "Delimiter" },
+
+    -- ["@conceal"] = { link = "Delimiter" },
 
     --
     -- Spell
