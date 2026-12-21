@@ -1064,6 +1064,7 @@ M.setup = function()
     texEnvArgName = { link = "GruvboxRed" },
     texCmdClass = { link = "GruvboxPurple" },
     texPartArgTitle = { link = "GruvboxAqua" },
+    texRefConcealedPArg = { fg = colors.violet },
 
     texCmdTitle = { link = "texCmd" },
     texCmdItem = { link = "texCmd" },
