@@ -133,7 +133,7 @@ M.setup = function()
     vCursor = { link = "Cursor" },
     iCursor = { link = "Cursor" },
     lCursor = { link = "Cursor" },
-    Special = { link = "GruvboxOrange" },
+    Special = { link = "Delimiter" },
     Comment = { fg = colors.fg7, italic = config.italic.comments },
     -- Todo         anything that needs extra attention; mostly the
     --              keywords TODO FIXME and XXX
