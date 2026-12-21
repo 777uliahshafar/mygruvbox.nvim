@@ -1075,6 +1075,7 @@ M.setup = function()
     texCmdInput = { link = "texCmdTitle" },
     texCmdBib = { link = "texCmdClass" },
     texCmdType = { link = "texCmd" },
+    texDelim = { link = "Delimiter" },
 
     -- Obsidian
     ObsidianTag = { link = "Macro" },
